@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - QR Scanner</title>
+    <style>
+        :root {
+            --primary: #2563EB;
+            --primary-dark: #1D4ED8;
+            --text-main: #1F2937;
+            --text-muted: #4B5563;
+            --bg-page: #F9FAFB;
+            --bg-card: #FFFFFF;
+            --border: #E5E7EB;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            line-height: 1.65;
+            margin: 0;
+            padding: 24px 16px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 40px 32px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border);
+        }
+
+        header {
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin: 0 0 8px 0;
+            font-weight: 700;
+        }
+
+        .meta {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            color: var(--text-main);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            border-left: 4px solid var(--primary);
+            padding-left: 12px;
+            font-weight: 600;
+        }
+
+        p, li {
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 16px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight-box {
+            background-color: #EFF6FF;
+            border-left: 4px solid var(--primary);
+            padding: 16px;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            color: #1E40AF;
+            font-weight: 500;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Privacy Policy</h1>
+        <p class="meta"><strong>App Name:</strong> QR Scanner</p>
+        <p class="meta"><strong>Application ID:</strong> com.aistudio.qrscanner.kspvql</p>
+        <p class="meta"><strong>Effective Date:</strong> August 27, 2026</p>
+    </header>
+
+    <section>
+        <h2>1. Overview</h2>
+        <p>This Privacy Policy applies to the <strong>QR Scanner</strong> mobile application (hereinafter referred to as the "App"). We respect your privacy and are committed to protecting it through our compliance with this policy. The App is designed with an offline-first, privacy-centric approach to scanning and creating QR codes and barcodes.</p>
+    </section>
+
+    <section>
+        <h2>2. Data Collection and Usage</h2>
+        <div class="highlight-box">
+            <p>We do NOT collect, store, or sell any personally identifiable information (PII) to our own servers or third parties.</p>
+        </div>
+        <p>All QR code scanning, barcode parsing, image decoding, and QR code generation are executed entirely locally on your device. Your scan history and generated codes are stored solely within your device's local database (Room database) and can be cleared by you at any time.</p>
+    </section>
+
+    <section>
+        <h2>3. Device Permissions and Why We Request Them</h2>
+        <p>To provide core barcode and QR scanning features, the App requests access to specific hardware capabilities:</p>
+        <ul>
+            <li><strong>Camera Permission (<code>android.permission.CAMERA</code>):</strong> Required strictly to capture live camera video for detecting and scanning QR codes/barcodes in real time. Video frames are analyzed in real time on-device and are never recorded, saved, or transmitted to any server.</li>
+            <li><strong>Photo/Storage Access:</strong> Used exclusively when you choose to scan a QR code from an existing image in your device's photo gallery or when you choose to save an exported QR code image.</li>
+            <li><strong>Vibration (<code>android.permission.VIBRATE</code>):</strong> Provides optional haptic feedback upon successful scan detection. Can be enabled or disabled in Settings.</li>
+            <li><strong>Internet Access (<code>android.permission.INTERNET</code>):</strong> Required to load advertisements provided by Google AdMob and to open external web links if you tap on a scanned URL.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>4. Third-Party Services & Advertising</h2>
+        <p>The App integrates third-party services that may collect information used to identify your device or serve advertisements in accordance with their respective privacy policies:</p>
+        <ul>
+            <li><strong>Google AdMob:</strong> We use Google AdMob to display banner, interstitial, and optional rewarded ads to keep the application free. Google AdMob may collect and process information such as device advertising identifiers (GAID), IP address, and app usage data to serve relevant ads. For more information on how Google processes ad data, please visit <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising & Privacy Policy</a>.</li>
+            <li><strong>Google ML Kit:</strong> The on-device barcode scanning engine is powered by Google ML Kit. Image analysis is performed locally on your device without transmitting image or video data to Google servers.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>5. Children's Privacy</h2>
+        <p>Our App is not directed to individuals under the age of 13. We do not knowingly collect personal identifiable information from children under 13.</p>
+    </section>
+
+    <section>
+        <h2>6. Security</h2>
+        <p>We value your trust in using our App. Because all scanning history and generated items remain on your local device, you maintain full control over your data. You can delete individual scan history records or clear the entire history database at any time from within the App's History or Settings screens.</p>
+    </section>
+
+    <section>
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy from time to time. You are advised to review this page periodically for any changes. Any updates will be posted on this page with a revised effective date.</p>
+    </section>
+
+    <section>
+        <h2>8. Contact Us</h2>
+        <p>If you have any questions or suggestions about this Privacy Policy, do not hesitate to contact us at:</p>
+        <p><strong>Email:</strong> <a href="mailto:manojkhatri98570@gmail.com">manojkhatri98570@gmail.com</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 QR Scanner. All rights reserved.</p>
+    </footer>
+</div>
+
+</body>
+</html>
